@@ -1,6 +1,12 @@
-# Compiled C outputs
-*.o
-*.out
-a.out
-**/bin/
-build/
+#Ignore all Files by default(Catches every compiled Binary with or without extension)
+*
+
+#Now, keep folders searchable
+!*/
+
+#Allow source code, notes and this .gitignore file
+!.gitignore
+!*.c
+!*.h
+!*.md
+!*.sh
